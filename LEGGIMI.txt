@@ -1,0 +1,11 @@
+MATTEO FINANCE ULTIMATE
+1. Estrai tutti i file dello ZIP.
+2. Crea un repository pubblico su github.com (es. matteo-finance).
+3. Carica i file nella radice del repository, non in una sottocartella.
+4. Settings > Pages > Deploy from a branch > main / (root) > Save.
+5. Apri l'indirizzo HTTPS pubblicato da GitHub Pages in Chrome Android.
+6. Menu ⋮ > Installa app / Aggiungi a schermata Home.
+Apri l'app online almeno una volta per attivare la cache offline.
+I dati rimangono nel browser sul dispositivo. Non caricare i backup su GitHub.
+Esporta backup JSON regolarmente. Il file contiene dati in chiaro.
+Versione iniziale: non verificata su Android reale. Nessuna sincronizzazione bancaria.
